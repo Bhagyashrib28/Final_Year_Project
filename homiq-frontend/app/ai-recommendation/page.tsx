@@ -3,7 +3,7 @@
 import { useState } from "react";
 import { Sparkles } from "lucide-react";
 import PropertyCard from "@/components/PropertyCard";
-import { properties } from "@/data/properties";
+import { properties } from "@/data/properties_tem";
 
 const questions = [
   { label: "Daily rhythm", options: ["Early riser", "Night owl", "Flexible"] },

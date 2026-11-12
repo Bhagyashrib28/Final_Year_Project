@@ -10,7 +10,7 @@ import {
   Check,
   Star,
 } from "lucide-react";
-import { formatINR, getProperty, properties } from "@/data/properties";
+import { formatINR, getProperty, properties } from "@/data/properties_tem";
 
 export function generateStaticParams() {
   return properties.map((p) => ({ id: p.id }));

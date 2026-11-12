@@ -3,7 +3,7 @@ import Link from "next/link";
 import { ShieldCheck, Sparkles, Eye } from "lucide-react";
 import SearchBar from "@/components/SearchBar";
 import PropertyCard from "@/components/PropertyCard";
-import { properties } from "@/data/properties";
+import { properties } from "@/data/properties_tem";
 
 const advantages = [
   {
