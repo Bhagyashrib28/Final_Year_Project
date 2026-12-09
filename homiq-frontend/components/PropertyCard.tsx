@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { ShieldCheck, Sparkles, Scan, Heart, Star } from "lucide-react";
-import { formatINR, type Property } from "@/data/properties";
+import { formatINR, type Property } from "@/data/properties_tem";
 
 export default function PropertyCard({ property }: { property: Property }) {
   return (

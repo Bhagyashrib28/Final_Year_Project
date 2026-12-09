@@ -14,7 +14,7 @@ import {
   Maximize,
   Check,
 } from "lucide-react";
-import { getProperty } from "@/data/properties";
+import { getProperty } from "@/data/properties_tem";
 
 const hotspots = ["Master Lounge", "Gourmet Kitchen", "Sunset Deck"];
 
