@@ -3,6 +3,7 @@ import { Fraunces, Inter } from "next/font/google";
 import "./globals.css";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import AuthGate from "@/components/AuthGate";
 
 const fraunces = Fraunces({
   subsets: ["latin"],
@@ -31,7 +32,7 @@ export default function RootLayout({
     <html lang="en">
       <body className={`${fraunces.variable} ${inter.variable} font-sans`}>
         <Navbar />
-        <main>{children}</main>
+        <main><AuthGate>{children}</AuthGate></main>
         <Footer />
       </body>
     </html>

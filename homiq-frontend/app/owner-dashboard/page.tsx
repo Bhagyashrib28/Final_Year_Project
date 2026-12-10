@@ -1,0 +1,1 @@
+export default function OwnerDashboard(){return <section className="mx-auto max-w-6xl px-6 py-16"><h1 className="font-display text-3xl font-semibold">Owner Dashboard</h1><p className="mt-3 text-homiq-muted">Welcome to your HomiQ owner workspace. Property management tools will be added here.</p></section>}

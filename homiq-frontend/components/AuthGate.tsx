@@ -1,0 +1,4 @@
+"use client";
+import {useEffect,useState} from "react";import {usePathname,useRouter} from "next/navigation";
+const publicPaths=["/login","/signup","/verify-otp","/forgot-password","/reset-password"];
+export default function AuthGate({children}:{children:React.ReactNode}){const path=usePathname();const router=useRouter();const [ready,setReady]=useState(false);useEffect(()=>{const isPublic=publicPaths.some(p=>path===p);const token=sessionStorage.getItem("homiq_access");if(!isPublic&&!token){router.replace("/login");return;}if(isPublic&&token&&(path==="/login"||path==="/signup")){router.replace("/properties");return;}setReady(true);},[path,router]);if(!ready)return <div className="flex min-h-[50vh] items-center justify-center text-sm text-homiq-muted">Checking your HomiQ session...</div>;return <>{children}</>;}
